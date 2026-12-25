@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: haqueos
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
